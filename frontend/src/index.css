@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#fafafa] text-slate-900 font-sans antialiased;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white border border-slate-200 shadow-md rounded-xl;
+  }
+  
+  .btn-primary {
+    @apply px-6 py-2 bg-[#0f172a] text-white font-semibold rounded-lg shadow-sm 
+           hover:bg-slate-800 active:bg-slate-900 transition-all duration-200 border border-slate-800;
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-2 bg-white text-slate-700 border border-slate-200 font-semibold rounded-lg 
+           hover:bg-slate-50 transition-all duration-200;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2 bg-white border border-slate-300 rounded-lg text-slate-900 focus:outline-none 
+           focus:ring-4 focus:ring-amber-50 focus:border-amber-500 transition-all duration-200 placeholder:text-slate-400;
+  }
+  
+  .status-badge {
+    @apply px-2.5 py-0.5 rounded-md text-xs font-bold uppercase tracking-wider;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-slate-100;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full hover:bg-slate-400 transition-colors;
+}
